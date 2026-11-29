@@ -66,7 +66,7 @@ try:
 except:
     SECRET_KEY = ""
 ALGORITHM = "HS256"
-ACCESS_TOKEN_EXPIRE_MINUTES = 30
+ACCESS_TOKEN_EXPIRE_MINUTES = 2 # 토큰은 받자마자 웹소켓 접속에 한 번 쓰므로 짧게 둔다
 
 pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
 valid_tokens = []
@@ -152,8 +152,8 @@ def get_current_auth(token: str, credentials_exception: Exception, ip: str):
         raise credentials_exception
     if source_ip is None or source_ip != ip:
         # 토큰을 생성할 때의 클라이언트 IP가 현재 요청을 보낸 IP와 일치하지 않는 경우
-        print("IP 불일치")
-        raise credentials_exception
+        # 모바일 통신망(통신사 NAT)에서는 연결마다 공인 IP가 바뀔 수 있어서, 거절하면 모바일에서 입장이 안 된다. 기록만 남긴다.
+        print("IP 불일치(허용)")
     if exp is None or exp < datetime.utcnow().timestamp():
         # 기한이 만료된 토큰인 경우
         print("기한 만료")
