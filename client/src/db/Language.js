@@ -25,6 +25,7 @@ export const Language = [
     settings: "Settings",
     reconnection_request: "Please reconnect with the same username.",
     reconnecting: "Reconnecting...",
+    connect_failed: "Could not connect to the server. Please try again.",
     ingame_title_text: "Thinking about which hand to play...",
     ingame_describe_text: (num) => {
       return `The game starts soon ( connected : ${num} ) `;
@@ -121,6 +122,7 @@ Get the most points in 60 seconds! 🤩`,
     limited_explain_text: " ",
     reconnection_request: "같은 이름으로 재접속해주시기 바랍니다.",
     reconnecting: "재접속 중...",
+    connect_failed: "서버에 연결하지 못했습니다. 다시 시도해 주세요.",
     ingame_title_text: "무엇을 낼지 고민하는 중..",
     ingame_describe_text: (num) => {
       return `난투가 곧 시작됩니다. ( 현재 : ${num}명 ) `;

@@ -64,7 +64,9 @@ function LoginBox() {
         // 토큰 요청과 웹소켓 연결 (WebSocketProvider의 signIn)
         await signIn(name, setIsLoading);
       } catch (error) {
+        // 토큰 요청 실패 또는 서버가 연결을 받기 전에 끊음
         console.log(error);
+        alert(Language[mode].connect_failed);
       } finally {
         setIsLoading(false); // 소켓 연결 실패했을 때에도
       }
