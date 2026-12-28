@@ -1,9 +1,10 @@
 # Rock-Paper-Scissors Brawl
 <img src="./client/public/RPS%20Brawl_logo_animated.gif" height=300>
 
-## November 30, 2026 — RPS Brawl returns!
+## Unfortunately, RPS Brawl is no longer in service.
 
-**Play**: https://rpsbrawl.ravitastudio.com  
+If you would like to play the game, please contact the creator by email!  
+**Contact**: 01030263252a@gmail.com  
 **Source code**: https://github.com/salt26/rpsbrawl
 
 **[한글 설명 보기](./README_Kor.md)**
@@ -46,7 +47,7 @@ Get the most points in 60 seconds! 🤩
 <img src="./client/src/assets/images/step6.png" height=200>
 
 ## How to play
-1. https://rpsbrawl.ravitastudio.com
+1. *The game is currently unavailable to play.*
    * You can play this on your PC or smartphone.
    * No installation required.
 2. Set your **language** and turn on the **music**. 🎵

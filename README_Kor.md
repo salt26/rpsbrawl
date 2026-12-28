@@ -1,9 +1,10 @@
 # 가위바위보 난투
 <img src="./client/public/RPS%20Brawl_logo_animated.gif" height=300>
 
-## 2026년 11월 30일, 가위바위보 난투가 돌아왔습니다!
+## 아쉽게도, 현재 서비스를 종료한 상태입니다.
 
-**플레이**: https://rpsbrawl.ravitastudio.com  
+게임을 플레이하고 싶다면 제작자에게 메일로 문의 주세요!  
+**제작자 연락처**: 01030263252a@gmail.com  
 **소스 코드**: https://github.com/salt26/rpsbrawl
 
 **[Read English documentation](./README.md)**
@@ -45,7 +46,7 @@
 <img src="./client/src/assets/images/step6.png" height=200>
 
 ## 플레이 방법
-1. https://rpsbrawl.ravitastudio.com
+1. *현재는 플레이가 불가능합니다.*
    * PC 또는 스마트폰에서도 즐길 수 있습니다!
    * 프로그램을 설치하지 않아도 됩니다.
 2. 접속하기 전에 먼저 **언어**를 설정하고 **음악**을 켜세요. 🎵
